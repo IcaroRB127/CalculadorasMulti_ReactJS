@@ -1,0 +1,54 @@
+.footer{
+    background-color: transparent;
+    text-align: center;
+    font-style: italic;
+}
+
+.social_list{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: 26px;
+    position: relative;
+}
+
+.social_list li,
+.copy_right i{
+    margin: 0 5px;
+}
+
+.social_list svg{
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.social_list svg:hover{
+    background: linear-gradient(to right, #3105d1, #7205d1);
+    color: rgba(255, 254, 254, 0.726);
+    border-radius: 5px;
+}
+
+.copy_right{
+    margin-top: 10px;
+}
+
+.copy_right span{
+    font-weight: bold;
+    background: linear-gradient(to right, #3105d1, #7205d1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+a, a:visited{
+    text-decoration: none;
+}
+
+@media (max-width: 450px){
+    .copy_right{
+        font-size: 15px;
+    }
+
+    .social_list svg{
+        font-size: 17px;
+    }
+}
